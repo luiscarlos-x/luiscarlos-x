@@ -1,94 +1,31 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/boas-vindas.png">
+    <img src="./assets/boas-vindas.gif" alt="Bem-vindo ao meu GitHub. Luis Carlos, full-stack, IA e robótica. Em pixel art, um robô e um monitor retrô diante de Teresina à noite." width="780">
+  </picture>
+</p>
 
-### Luis Carlos · Desenvolvedor Full-Stack e Bacharelando em Inteligência Artificial 
+# Oi, eu sou Luis Carlos 👋
 
----
+Sou desenvolvedor full-stack, bacharelando em Inteligência Artificial na PIT e professor de robótica educacional. Trabalho com aplicações web, estudo machine learning e levo programação e prototipagem para a sala de aula. Moro em Teresina, Piauí.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1000&color=6EE7B7&center=true&vCenter=true&width=500&lines=Full-Stack+Dev+%7C+PHP+%2F+JS+%2F+Python;IoT+%26+Embedded+Systems+%7C+Arduino;Bacharelando+em+Inteligência+Artificial;Teresina%2C+Piauí+%E2%80%94+Brasil)](https://github.com/luiscarlos-x)
+## Projetos em destaque
 
-</div>
+| Projeto | O que faz | Tecnologias |
+| --- | --- | --- |
+| [TechCidadão](https://github.com/luiscarlos-x/techcidadao) | Plataforma colaborativa para avaliar serviços públicos em Matões, Maranhão. | PHP, JavaScript, MVC |
+| [Cordel](https://github.com/luiscarlos-x/Cordel) | Plataforma para preservar a cultura do cordel, com CMS próprio para publicar textos e mídias. | PHP, Web |
+| [Senda](https://github.com/luiscarlos-x/senda) | Transferência de arquivos entre dispositivos pelo navegador, com pareamento por QR Code. | JavaScript, P2P |
+| [Alcanced](https://github.com/luiscarlos-x/alcanced) | Aplicativo para acompanhar metas e hábitos. | JavaScript |
+| [Bybell](https://github.com/luiscarlos-x/IA-que-ler-livros---Bybell) | Ferramenta para extrair e analisar dados de livros e documentos extensos. | Python, NLP |
 
----
+## Tecnologias
 
-## Sobre mim
-
-```yaml
-nome: Luis Carlos Barbosa de Almeida
-formação:
-  - Bacharelado em Inteligência Artificial · PIT (Em andamento)
-interesses:
-  - Desenvolvimento Full-Stack
-  - Inteligência Artificial & Machine Learning
-  - IoT e Sistemas Embarcados
-```
-
----
-
-## Skills
-
-<div align="center">
-
-| Back-end | Front-end | Ferramentas |
-|:---:|:---:|:---:|
-| PHP | JavaScript | Git / GitHub |
-| Python | HTML5 / CSS3 | Arduino / IoT |
-| C++ | Integração com APIs | Prototipagem de Hardware |
-
-</div>
-
----
-
-## Projetos
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>🏛️ TechCidadão</h3>
-      <p>Plataforma colaborativa para diagnóstico e avaliação de serviços públicos em Matões-MA. Arquitetura MVC, banco de dados e interface responsiva.</p>
-      <code>PHP · JavaScript · MVC</code>
-    </td>
-    <td width="50%">
-      <h3>📜 Cordel</h3>
-      <p>Plataforma digital para preservação da cultura do cordel. CMS próprio com suporte a publicação de texto e mídia.</p>
-      <code>PHP · Web · Cultura</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>📡 Senda</h3>
-      <p>Transferência de arquivos locais via QR Code no navegador. Lógica de rede e manipulação de I/O de arquivos sem servidor externo.</p>
-      <code>JavaScript · QR · P2P</code>
-    </td>
-    <td width="50%">
-      <h3>🎯 Alcanced</h3>
-      <p>App para rastreamento de metas, hábitos e produtividade pessoal com interface limpa e focada.</p>
-      <code>JavaScript · Productivity</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>📚 Bybell</h3>
-      <p>Ferramenta de análise e extração automatizada de dados de livros e documentos extensos com Python.</p>
-      <code>Python · NLP · Automation</code>
-    </td>
-    <td width="50%">
-      <h3>🤖 Em construção...</h3>
-      <p>Sempre tem algo novo no forno. Acompanhe o repositório.</p>
-      <code>🔭 Watch this space</code>
-    </td>
-  </tr>
-</table>
-
----
-
-</div>
-
----
+- **Web** · PHP, JavaScript, HTML, CSS e integração com APIs
+- **Dados e IA** · Python e machine learning
+- **Robótica e IoT** · Arduino, C++ e prototipagem de hardware
+- **Versionamento** · Git e GitHub
 
 ## Contato
 
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Gmail-luiscarlos20507%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:luiscarlos20507@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-luiscarlos--x-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/luiscarlos-x)
-
-</div>
+Me chama para conversar sobre desenvolvimento web, IA ou robótica educacional. [E-mail](mailto:luiscarlos20507@gmail.com)
